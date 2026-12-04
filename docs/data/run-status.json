@@ -1,6 +1,15 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-04T18:06:33.078Z",
+      "status": "success",
+      "observations": 16,
+      "dates": [
+        "2026-12-03",
+        "2026-12-04"
+      ]
+    },
+    {
       "timestamp": "2026-12-03T20:34:18.549Z",
       "status": "success",
       "observations": 16,
@@ -163,13 +172,8 @@
       "timestamp": "2026-11-25T19:24:24.849Z",
       "status": "failed",
       "error": "SNCF API 404: The entry point: stop_area:SNCF:87182105 is not valid"
-    },
-    {
-      "timestamp": "2026-11-25T03:33:50.255Z",
-      "status": "failed",
-      "error": "SNCF API 404: The entry point: stop_area:SNCF:87182105 is not valid"
     }
   ],
-  "lastSuccessAt": "2026-12-03T20:34:18.549Z",
+  "lastSuccessAt": "2026-12-04T18:06:33.078Z",
   "lastFailedAt": "2026-11-25T19:24:24.849Z"
 }
