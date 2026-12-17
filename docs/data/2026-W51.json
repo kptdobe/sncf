@@ -533,12 +533,12 @@
       "trainNumber": "TER Basel SBB",
       "scheduledDeparture": "2026-12-17T08:02:00",
       "scheduledArrival": "2026-12-17T08:20:00",
-      "actualDeparture": "2026-12-17T08:07:00",
-      "actualArrival": "2026-12-17T08:25:00",
-      "departureDelay": 5,
-      "arrivalDelay": 5,
+      "actualDeparture": "2026-12-17T08:02:00",
+      "actualArrival": "2026-12-17T08:20:00",
+      "departureDelay": 0,
+      "arrivalDelay": 0,
       "cancelled": false,
-      "status": "SIGNIFICANT_DELAYS",
+      "status": "",
       "cause": null
     },
     {
@@ -554,11 +554,11 @@
       "scheduledDeparture": "2026-12-17T08:32:00",
       "scheduledArrival": "2026-12-17T08:50:00",
       "actualDeparture": "2026-12-17T08:32:00",
-      "actualArrival": "2026-12-17T08:55:00",
+      "actualArrival": "2026-12-17T08:50:00",
       "departureDelay": 0,
-      "arrivalDelay": 5,
+      "arrivalDelay": 0,
       "cancelled": false,
-      "status": "SIGNIFICANT_DELAYS",
+      "status": "",
       "cause": null
     },
     {
