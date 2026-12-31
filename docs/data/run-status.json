@@ -1,6 +1,15 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-31T01:04:34.532Z",
+      "status": "success",
+      "observations": 8,
+      "dates": [
+        "2026-12-30",
+        "2026-12-31"
+      ]
+    },
+    {
       "timestamp": "2026-12-30T23:41:19.545Z",
       "status": "success",
       "observations": 8,
@@ -167,17 +176,8 @@
         "2026-12-22",
         "2026-12-23"
       ]
-    },
-    {
-      "timestamp": "2026-12-22T16:56:35.975Z",
-      "status": "success",
-      "observations": 14,
-      "dates": [
-        "2026-12-21",
-        "2026-12-22"
-      ]
     }
   ],
-  "lastSuccessAt": "2026-12-30T23:41:19.545Z",
+  "lastSuccessAt": "2026-12-31T01:04:34.532Z",
   "lastFailedAt": "2026-11-25T19:24:24.849Z"
 }
