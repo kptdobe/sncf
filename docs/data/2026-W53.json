@@ -780,6 +780,26 @@
       "cancelled": true,
       "status": "NO_SERVICE",
       "cause": null
+    },
+    {
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "trainId": "e1838",
+      "period": "evening",
+      "label": "18:38",
+      "direction": "Basel SBB → Sierentz",
+      "origin": "Basel SBB",
+      "destination": "Sierentz",
+      "trainNumber": null,
+      "scheduledDeparture": "2027-01-01T18:38:00",
+      "scheduledArrival": "2027-01-01T18:56:00",
+      "actualDeparture": null,
+      "actualArrival": null,
+      "departureDelay": null,
+      "arrivalDelay": null,
+      "cancelled": true,
+      "status": "NO_SERVICE",
+      "cause": null
     }
   ]
 }
